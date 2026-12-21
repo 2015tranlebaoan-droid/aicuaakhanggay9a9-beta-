@@ -1,0 +1,7 @@
+name = "bkhang-ai-beta"
+main = "worker.js"
+compatibility_date = "2026-12-21"
+
+[vars]
+OPENAI_BASE_URL = "https://api.openai.com/v1"
+ALLOWED_ORIGIN = "*"
